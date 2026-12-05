@@ -1,6 +1,6 @@
 # MessengerAgregator_Analytics
 
-[Read the PDF version](README_ENG.pdf)
+[English](README_ENG.md) · [Русский](README_RU.md) · [English (PDF)](README_ENG.PDF) · [Русский (PDF)](README.PDF)
 
 ## Message and conversation archive
 
