@@ -1,13 +1,12 @@
-from typing import Type
+from typing import Type, Any
 
 from fastapi import HTTPException
+from sqlalchemy import Row
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import DeclarativeMeta
 from starlette import status
 
 from db_postgres.postgres_init.declarative_base_model import Base
-from db_postgres.postgres_models.webhook_conversation_model import (
-    WebhookConversationModel)
 from db_postgres.postgres_queries_utils.model_object_attrs_update import (
     update_model_obj_no_commit)
 
@@ -16,8 +15,9 @@ async def create_cache_new_model_obj_qry(
         ModelClassORM: Type[Base] | DeclarativeMeta,
         ongoing_session: AsyncSession,
         new_data: dict,
+        skip_invalid_attrs: bool = False,
         log_new_data: bool = False
-) -> WebhookConversationModel | None:
+) -> Row[tuple[Any, ...]] | None:
     if not new_data:
         return None
 
@@ -25,6 +25,7 @@ async def create_cache_new_model_obj_qry(
         new_model_obj = ModelClassORM()
         update_model_obj_no_commit(orm_model_object=new_model_obj,
                                    new_update_data=new_data,
+                                   skip_invalid_attrs=skip_invalid_attrs,
                                    log_update_data=log_new_data)
         ongoing_session.add(new_model_obj)
         await ongoing_session.flush()

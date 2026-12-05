@@ -262,3 +262,25 @@ ML_BERT_train_datasets/DATASETS_BACKUP/*
 temporary_audio/
 audio_samples/
 __temp/
+*.session
+*.session-journal
+
+*/envs
+*/env
+
+env_backup/
+env_backup/*
+
+TEMP_MINIO_FILES/
+TEMP_MINIO_FILES/*
+
+# Local secret-bearing runtime configuration files.
+.configs_*.ini
+docker_compose/.env*
+
+.env.*
+!.env.example
+!.env.*.example
+
+_backup/*
+/.vscode/settings.json
