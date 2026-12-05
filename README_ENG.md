@@ -1,6 +1,6 @@
 # MessengerAgregator_Analytics
 
-[English](README_ENG.md) · [Русский](README_RU.md) · [English (PDF)](README_ENG.PDF) · [Русский (PDF)](README.PDF)
+[English](/README_ENG.md) · [Русский](/README.md) · [English (PDF)](/README_ENG.pdf) · [Русский (PDF)](/README.pdf)
 
 ## Message and conversation archive
 
@@ -39,8 +39,8 @@ Each line connects Analytics to a participant. The S3 connection is indirect. An
 
 **Source files**
 
-- [main.py](main.py)
-- [PROJECT_ARCHITECTURE.md](PROJECT_ARCHITECTURE.md)
+- [main.py](/main.py)
+- [PROJECT_ARCHITECTURE.md](/PROJECT_ARCHITECTURE.md)
 
 ## How a message edit enters the archive
 
@@ -77,8 +77,8 @@ The message text and archive IDs are examples.
 
 **Source files**
 
-- [fast_api/app_global_api_webhooks/router_global_api_webhooks.py](fast_api/app_global_api_webhooks/router_global_api_webhooks.py)
-- [utils_specific/get_additional_event_data.py](utils_specific/get_additional_event_data.py)
+- [fast_api/app_global_api_webhooks/router_global_api_webhooks.py](/fast_api/app_global_api_webhooks/router_global_api_webhooks.py)
+- [utils_specific/get_additional_event_data.py](/utils_specific/get_additional_event_data.py)
 
 ## What PostgreSQL stores
 
@@ -115,8 +115,8 @@ Each arrow runs from a parent record to a table that holds a foreign key. The di
 
 **Source files**
 
-- [db_postgres/postgres_models/webhook_global_model.py](db_postgres/postgres_models/webhook_global_model.py)
-- [db_postgres/postgres_models/_pact_pgs_models](db_postgres/postgres_models/_pact_pgs_models)
+- [db_postgres/postgres_models/webhook_global_model.py](/db_postgres/postgres_models/webhook_global_model.py)
+- [db_postgres/postgres_models/_pact_pgs_models](/db_postgres/postgres_models/_pact_pgs_models)
 
 ## Retrieve earlier messages
 
@@ -148,8 +148,8 @@ POST /global_msg_aggregator/dialog_messages_archive returns one page of history 
 
 **Source files**
 
-- [fast_api/app_get_dialog_messages_archive/scheme_dialog_messages_archive.py](fast_api/app_get_dialog_messages_archive/scheme_dialog_messages_archive.py)
-- [db_postgres/postgres_queries/qry_get_dialog_messages_archive.py](db_postgres/postgres_queries/qry_get_dialog_messages_archive.py)
+- [fast_api/app_get_dialog_messages_archive/scheme_dialog_messages_archive.py](/fast_api/app_get_dialog_messages_archive/scheme_dialog_messages_archive.py)
+- [db_postgres/postgres_queries/qry_get_dialog_messages_archive.py](/db_postgres/postgres_queries/qry_get_dialog_messages_archive.py)
 
 ## Two requests for one conversation
 
@@ -185,8 +185,8 @@ sequenceDiagram
 
 **Source files**
 
-- [fast_api/app_get_dialog_messages_archive/router_get_dialog_messages_archive.py](fast_api/app_get_dialog_messages_archive/router_get_dialog_messages_archive.py)
-- [db_postgres/postgres_queries/qry_get_dialog_messages_archive.py](db_postgres/postgres_queries/qry_get_dialog_messages_archive.py)
+- [fast_api/app_get_dialog_messages_archive/router_get_dialog_messages_archive.py](/fast_api/app_get_dialog_messages_archive/router_get_dialog_messages_archive.py)
+- [db_postgres/postgres_queries/qry_get_dialog_messages_archive.py](/db_postgres/postgres_queries/qry_get_dialog_messages_archive.py)
 
 ## Web API and operator panel
 
@@ -219,8 +219,8 @@ Find the conversation and copy its local_id. Use that ID in the conversation fil
 
 **Source files**
 
-- [admin_panel/admin_views/_pact_admin_views](admin_panel/admin_views/_pact_admin_views)
-- [fast_api/app_get_paginated_messages/router_get_all_messages.py](fast_api/app_get_paginated_messages/router_get_all_messages.py)
+- [admin_panel/admin_views/_pact_admin_views](/admin_panel/admin_views/_pact_admin_views)
+- [fast_api/app_get_paginated_messages/router_get_all_messages.py](/fast_api/app_get_paginated_messages/router_get_all_messages.py)
 
 ## Registered routes
 
@@ -251,9 +251,9 @@ Combine each group’s prefix with a suffix to get the full path. Both groups us
 
 **Source files**
 
-- [main.py](main.py)
-- [utils_common/validate_log_pydantic_errors.py](utils_common/validate_log_pydantic_errors.py)
-- [fast_api/_pact_fastapi_aps/app_pact_webhooks/router_pact_webhooks.py](fast_api/_pact_fastapi_aps/app_pact_webhooks/router_pact_webhooks.py)
+- [main.py](/main.py)
+- [utils_common/validate_log_pydantic_errors.py](/utils_common/validate_log_pydantic_errors.py)
+- [fast_api/_pact_fastapi_aps/app_pact_webhooks/router_pact_webhooks.py](/fast_api/_pact_fastapi_aps/app_pact_webhooks/router_pact_webhooks.py)
 
 ## Where to find the implementation
 
@@ -295,8 +295,8 @@ MessengerAgregator_Analytics/
 
 **Source files**
 
-- [db_postgres/postgres_init/db_tables_init_imports.py](db_postgres/postgres_init/db_tables_init_imports.py)
-- [_tests/fast_api/test_dialog_messages_archive_contract.py](_tests/fast_api/test_dialog_messages_archive_contract.py)
+- [db_postgres/postgres_init/db_tables_init_imports.py](/db_postgres/postgres_init/db_tables_init_imports.py)
+- [_tests/fast_api/test_dialog_messages_archive_contract.py](/_tests/fast_api/test_dialog_messages_archive_contract.py)
 
 ## API and storage settings
 
@@ -328,9 +328,9 @@ The bucket and key in the archive record identify the MinIO object. The file con
 
 **Source files**
 
-- [configs/settings.py](configs/settings.py)
-- [_docs/msgs_aggreg_sensitive_config_samples/README.md](_docs/msgs_aggreg_sensitive_config_samples/README.md)
-- [docker_compose/S3_MINIO_RUNBOOK.md](docker_compose/S3_MINIO_RUNBOOK.md)
+- [configs/settings.py](/configs/settings.py)
+- [_docs/msgs_aggreg_sensitive_config_samples/README.md](/_docs/msgs_aggreg_sensitive_config_samples/README.md)
+- [docker_compose/S3_MINIO_RUNBOOK.md](/docker_compose/S3_MINIO_RUNBOOK.md)
 
 ## Start the database and verify the archive
 
@@ -365,6 +365,6 @@ python -m unittest _tests.fast_api.test_dialog_messages_archive_contract
 
 **Source files**
 
-- [main.py](main.py)
-- [docker_compose/POSTGRES_RUNBOOK.md](docker_compose/POSTGRES_RUNBOOK.md)
-- [_tests/fast_api/test_dialog_messages_archive_contract.py](_tests/fast_api/test_dialog_messages_archive_contract.py)
+- [main.py](/main.py)
+- [docker_compose/POSTGRES_RUNBOOK.md](/docker_compose/POSTGRES_RUNBOOK.md)
+- [_tests/fast_api/test_dialog_messages_archive_contract.py](/_tests/fast_api/test_dialog_messages_archive_contract.py)
