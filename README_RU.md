@@ -1,6 +1,6 @@
 # MessengerAgregator_Analytics
 
-[English](/README_ENG.md) · [Русский](/README.md) · [English (PDF)](/README_ENG.pdf) · [Русский (PDF)](/README.pdf)
+[English](/README.md) · [Русский](/README_RU.md) · [English (PDF)](/README.pdf) · [Русский (PDF)](/README_RU.pdf)
 
 ## Архив сообщений и диалогов
 
